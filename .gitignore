@@ -1,0 +1,6 @@
+# Backup & ekspor data pribadi: jangan pernah di-commit
+dompet-backup*.json
+dompet-transaksi*.csv
+*.csv
+.DS_Store
+Thumbs.db
